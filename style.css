@@ -57,6 +57,7 @@
 }
 body {
     margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
 }
 
 
@@ -67,18 +68,49 @@ nav {
   justify-content: space-between;
   align-items: center;
 }
-.lefthead {
+.leftnav {
     display: flex;
-    gap: 1rem;
+    gap: 4px;
+    align-items: center;
+    padding: 5px;
 }
-.lefthead img {
+.leftnav img {
     width: 56px;
     height: 56px;
+    border-radius: 50%;
+}
+.leftnav h1 {
+    color: var(--text-inverse);
+    font-weight: bold;
+}
+.expense {
+    color: var(--color-primary-light);
+}
+.rightnav {
+    display: flex;
+    gap: 5px;
+    padding: 1rem;
+}
+.rightnav span {
+    color: var(--text-inverse);
+    font-weight: bold;
+    font-style: italic;
+}
+.rightnav i {
+    color: var(--color-primary);
+    font-size: 2rem;  
+    font-weight: bold;
 }
 
 
 /* 
 git add .
-git commit -m "Started the navbar and it's css"
+git commit -m "winded up with the navbar"
 git push
 */
+
+@media (max-width: 768px) {
+    .leftnav h1 {
+        display: none;
+    }
+}
