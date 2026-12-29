@@ -1,0 +1,71 @@
+*{
+    box-sizing: border-box;
+}
+:root {
+  /* === Backgrounds & Surfaces === */
+  --bg-page: #f4f6fc;
+  --bg-surface: #ffffff;
+  --bg-input: #f8fafc;
+  --bg-table-footer: #ebe5ff;
+
+  /* === Header, Footer & Dark Accents === */
+  --bg-navy-dark: #101438;
+  --bg-navy-gradient-end: #1c1f52;
+
+  /* === Brand & Primary Actions === */
+  --color-primary: #5928d8;
+  --color-primary-hover: #471db5;
+  --color-primary-light: #7c5cfa; /* "Expense" text highlight */
+
+  /* === Typography === */
+  --text-primary: #11183c;
+  --text-secondary: #5a647e;
+  --text-muted: #9aa3b8;
+  --text-inverse: #ffffff;
+  --text-inverse-muted: #c7cde3;
+
+  /* === Borders & Dividers === */
+  --border-light: #e2e8f0;
+  --border-subtle: #edf2f7;
+
+  /* === Stat Card Icon Colors === */
+  --stat-green: #22b548;
+  --stat-blue: #257bf4;
+  --stat-purple: #6b2cf5;
+  --stat-teal: #189e84;
+
+  /* === Category Badges (Background & Text) === */
+  --cat-transport-bg: #dbeafe;
+  --cat-transport-text: #1d4ed8;
+  --cat-transport-icon: #8bb4f8;
+
+  --cat-food-bg: #dcfce7;
+  --cat-food-text: #15803d;
+  --cat-food-icon: #8ce0a8;
+
+  --cat-comm-bg: #fef3c7;
+  --cat-comm-text: #b45309;
+  --cat-comm-icon: #fcd378;
+
+  --cat-others-bg: #f3e8ff;
+  --cat-others-text: #6d28d9;
+  --cat-others-icon: #f095c8;
+
+  /* === Semantic / Status === */
+  --color-danger: #f43f5e;
+  --color-danger-hover: #e11d48;
+}
+
+
+
+
+.navbar {
+  background: linear-gradient(90deg, var(--bg-navy-dark), var(--bg-navy-gradient-end));
+}
+
+
+/* 
+git add .
+git commit -m "Second commit add logo,variables and setting the scene"
+git push
+*/
