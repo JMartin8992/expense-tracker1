@@ -104,6 +104,7 @@ nav {
 header {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    margin: 1rem;
     gap: 1rem;
 }
 .header-divs {
@@ -111,15 +112,27 @@ header {
     background-color: var(--bg-page);
     box-shadow: 2px 3px 4px var(--text-muted);
     border-radius: 12px;
-    margin: 1rem;
     padding: 5px;
     align-items: center;
-    justify-content: space-between;
+    justify-content: space-around;
+}
+.header-divs i {
+    font-size: 2.5rem;
+    color: var(--bg-surface);
+    border-radius: 50%;
+    /* padding: 15px; */
+    /* align-items: center; */
+}
+.header-icons {
+    background-color: #15803d;
+    align-items: center;
+    padding: 10px;
+    display: flex;
 }
 
 /* 
 git add .
-git commit -m "working on the header"
+git commit -m "still working on the header"
 git push
 */
 
