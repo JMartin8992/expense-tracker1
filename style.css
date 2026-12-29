@@ -55,17 +55,30 @@
   --color-danger: #f43f5e;
   --color-danger-hover: #e11d48;
 }
+body {
+    margin: 0;
+}
 
 
 
-
-.navbar {
+nav {
   background: linear-gradient(90deg, var(--bg-navy-dark), var(--bg-navy-gradient-end));
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.lefthead {
+    display: flex;
+    gap: 1rem;
+}
+.lefthead img {
+    width: 56px;
+    height: 56px;
 }
 
 
 /* 
 git add .
-git commit -m "Second commit add logo,variables and setting the scene"
+git commit -m "Started the navbar and it's css"
 git push
 */
