@@ -117,22 +117,33 @@ header {
     justify-content: space-around;
 }
 .header-divs i {
-    font-size: 2.5rem;
+    font-size: 2rem;
     color: var(--bg-surface);
-    border-radius: 50%;
-    /* padding: 15px; */
-    /* align-items: center; */
 }
-.header-icons {
-    background-color: #15803d;
-    align-items: center;
+.header-icons1 {
+    background-color: var(--stat-green);
     padding: 10px;
-    display: flex;
+    border-radius: 50%;
+}
+.header-icons2 {
+    background-color: var(--cat-transport-text);
+    padding: 10px;
+    border-radius: 50%;
+}
+.header-icons3 {
+    background-color: var(--stat-purple);
+    padding: 10px;
+    border-radius: 50%;
+}
+.header-icons4 {
+    background-color: var(--stat-teal);
+    padding: 10px;
+    border-radius: 50%;
 }
 
 /* 
 git add .
-git commit -m "still working on the header"
+git commit -m "finsihed with the header icons"
 git push
 */
 
