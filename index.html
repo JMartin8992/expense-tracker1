@@ -56,6 +56,37 @@
             </div>
         </div>
     </header>
+    <main>
+        <div id="addExpense" >
+            <div class="form-header">
+                <i class="fa-solid fa-plus"></i>
+                <h2>Add Expense</h2>
+            </div>
+            <form>
+                <label for="expense">Expense Name</label>
+                <input type="text" placeholder="e.g Lunch or Transport" id="expense" >
+                <label for="amount">Amount(UGX)</label>
+                <input type="number" placeholder="e.g 10000" id="amount">
+                <select name="category" id="category">
+                    <option value="food">Food</option>
+                    <option value="transport">Transport</option>
+                    <option value="medicine">Medicine</option>
+                    <option value="airtime">Airtime</option>
+                    <option value="stationery">Staionery</option>
+                    <!-- i omitted the icon for another day -->
+                </select>
+                 <i class="fa-solid fa-plus"></i>
+                <button id="addExpenseBtn">Add Expense</button>
+            </form>
+        </div>
+        <div id="yourExpenses">
+            <div class="expensesHeader">
+                <div class="eHL">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </main>
 
     <script src="script.js"></script>
 </body>
