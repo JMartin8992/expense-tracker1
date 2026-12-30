@@ -158,8 +158,8 @@ header {
 }
 /* 
 git add .
-git commit -m "finsihed with headerps and the header too"
-git push
+git commit -m "simple tweak"
+git push 
 */
 
 @media (max-width: 768px) {
