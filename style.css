@@ -156,9 +156,23 @@ header {
     font-size: 2rem;
     font-weight: bolder;
 }
+main {
+    /* * {
+  outline: 1px solid rgba(255, 0, 0, 0.5);
+  background: rgba(255, 0, 0, 0.05);
+} */
+
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    gap: 1rem;
+    border: 1px solid var(--text-inverse-muted);
+    margin: auto;
+    border-radius: 12px;
+
+}
 /* 
 git add .
-git commit -m "finised the main right html"
+git commit -m "started working on the style for the main"
 git push 
 */
 
