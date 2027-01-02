@@ -169,8 +169,10 @@ main {
     border: 1px solid var(--text-inverse-muted); */
     margin: auto;
 }
+/* aside */
 #addExpense {
     display: flex;
+    overflow: hidden;
     flex-direction: column;
     align-items: flex-start;
     gap: 10px;
@@ -218,9 +220,45 @@ form select {
     color: var(--text-inverse);
     font-size: 1.1rem;
 }
+/* aside right  */
+#yourExpenses {
+    display: grid;
+    grid-template-rows: repeat(1fr);
+    border-radius: 12px;
+    border: 2px solid var(--text-inverse-muted);
+    overflow: hidden;
+}
+.expensesHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: .75rem;
+    background-color: var(--bg-navy-dark);
+    color: var(--text-inverse);
+    width: 100%;
+}
+.eHL {
+    width: 100%;
+}
+.eHR {
+    display: flex;
+    gap: 10px;
+    width: 100%;
+    justify-content: flex-end;
+    align-items: center;
+}
+.eHR select {
+    border: 1px solid var(--text-muted);
+    border-radius: 7px;
+    padding: 10px;
+    width: 30%;
+}
+
+
+
 /* 
 git add .
-git commit -m "added more stiches to the aside"
+git commit -m "added styles for left main top"
 git push 
 */
 
