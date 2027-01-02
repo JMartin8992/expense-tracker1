@@ -181,7 +181,8 @@ main {
 .form-header {
     display: flex;
     /* justify-content: center; */
-    gap: .85rem;
+    gap: .5rem;
+    padding: 0 10px;
     align-items: center;
     background-color: var(--cat-others-text);
     color: var(--text-inverse);
@@ -190,7 +191,7 @@ main {
 form {
     display: fleX;
     flex-direction: column;
-    gap: .55rem;
+    gap: 1rem;
     padding: 12px;
     width: 100%;
 }
@@ -219,7 +220,7 @@ form select {
 }
 /* 
 git add .
-git commit -m "finished styling the aside in the main"
+git commit -m "added more stiches to the aside"
 git push 
 */
 
